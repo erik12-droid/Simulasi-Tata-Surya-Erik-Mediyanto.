@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Tata Surya Lengkap</title>
+<link rel="stylesheet" href="style.css">
+<script async src="https://unpkg.com/es-module-shims@1.10.0/dist/es-module-shims.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="panel">
+  <h2>🌞 SIMULASI TATA SURYA</h2>
+  <p><b>Nama:</b> Erik Mediyanto</p>
+  <p><b>NPM:</b> 2513025048</p>
+
+  <div class="btn-group">
+    <button onclick="play()">▶ Play</button>
+    <button onclick="pause()">⏸ Pause</button>
+    <button onclick="resetSystem()">↺ Reset</button>
+  </div>
+
+  <div id="info">Klik planet untuk melihat informasi.</div>
+
+  <div class="control">
+    <h3>Kontrol</h3>
+    <p>⬆ / ⬇ &nbsp; Percepat / Perlambat Orbit</p>
+    <p>🖱 Klik Planet → Info</p>
+    <p>🖱 Hover Planet → Perbesar (Skala)</p>
+    <p>🖱 Drag Mouse → Putar Kamera</p>
+
+    <div class="zoom-row">
+      <span>🌞 Skala Matahari:</span>
+      <span id="sunScaleVal">1.0x</span>
+    </div>
+    <div class="btn-group">
+      <button onclick="zoomSunIn()">🔍 Perbesar</button>
+      <button onclick="zoomSunOut()">🔎 Perkecil</button>
+    </div>
+  </div>
+
+  <div class="transformasi">
+    <h3>Transformasi 3D</h3>
+    <p>🔄 <b>Rotasi</b> — Planet & Matahari</p>
+    <p>➡ <b>Translasi</b> — Gerak Orbit</p>
+    <p>⤢ <b>Skala</b> — Hover & Zoom Matahari</p>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
